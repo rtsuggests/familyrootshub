@@ -24,6 +24,21 @@ const nextConfig = {
         destination: "/free-starter-kit",
         permanent: true,
       },
+      {
+        source: "/blog/cemetery-research-headstone-symbolism",
+        destination: "/blog/cemetery-field-research-grave-symbols",
+        permanent: true,
+      },
+      {
+        source: "/blog/digital-genealogy-ipad-goodnotes-guide",
+        destination: "/blog/digital-genealogy-planner-ipad-goodnotes",
+        permanent: true,
+      },
+      {
+        source: "/blog/free-family-tree-starter-guide",
+        destination: "/blog/free-family-tree-starter-kit-guide",
+        permanent: true,
+      },
     ];
   },
   webpack: (config, { isServer }) => {
